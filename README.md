@@ -1,0 +1,2 @@
+# trendyhubteam.github.io
+Trendy.
